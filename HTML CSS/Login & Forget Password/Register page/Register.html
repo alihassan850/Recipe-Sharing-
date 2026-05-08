@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DishDive</title>
+
+<style>
+    
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    box-sizing: border-box;
+}
+
+
+
+
+.login nav {
+    background-color: #444;
+    overflow: hidden;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 1rem;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #555;
+}
+
+main {
+    padding: 2rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.birthday-container {
+    background-color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.birthday-container h1 {
+    margin-bottom: 0;
+    color: #333;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+
+button {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: #1c9f34;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+</style>
+
+</head>
+<body>
+  
+
+
+    <main>
+        <!-- Register Form -->
+        <section id="register">
+            <h2>Personal Infomation</h2>
+            <form action="register" method="POST">
+                <label for="username">First Name:</label>
+                <input type="text" id="username" name="username" required>
+                <label for="lastname">Last Name</label>
+                <input type="text" id="lastname" name="lastname" required>
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" required>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                
+            </form>
+        </section>
+
+        <!-- Birthday and Gender -->
+        <section id="login">
+            <h2>Birthday and Gender</h2>
+            
+
+            <div class="birthday-container">
+                <form action="submit-birthday" method="POST">
+                    
+                    <div class="input-group">
+                        <label for="month">Month</label>
+                        <input type="number" id="month" name="month" min="1" max="12" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="day">Day</label>
+                        <input type="number" id="day" name="day" min="1" max="31" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="year">Year</label>
+                        <input type="number" id="year" name="year" min="1900" max="2100" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="gender">Gender:</label>
+                <input type="text" id="gender" name="gender" required>
+                        <button type="submit"><a href="d:\Project of CS519\Code\Front Page\Home Page.html">Register</a></button>
+                    </div>
+                    
+                  
+                    
+                </form> 
+             </div>          
+
+        </section>
+
+       
+       
+    </main>
+
+   
+</body>
+</html>
